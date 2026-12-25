@@ -20,10 +20,9 @@ The unedited source CSV in `data/` contains 10,000 patient rows across 15 column
 - Patients with Health Condition = `CALCULATE(DISTINCTCOUNT('Smoking_Health_Analysis'[Patient_ID]), 'Smoking_Health_Analysis'[Health_Condition] <> "No Diagnosed Condition", NOT(ISBLANK('Smoking_Health_Analysis'[Health_Condition])))`
 
 ## 5. Dashboard preview
-![Dashboard](Screenshot1/dashboard.png)
-![Dashboard](Screenshot2/dashboard.png)
-![Dashboard](Screenshot3/dashboard.png)
-
+![Dashboard Page 1](Screenshot%201%20(smoking%20analysis).png)
+![Dashboard Page 2](Screenshot%202%20(smoking%20analysis).png)
+![Dashboard Page 3](Screenshot%203%20(smoking%20analysis).png)
 ## 6. Key findings
 1. Out of 10,000 total patients (10K on card display), roughly 3,000 (3K) are active `Current Smoker` records, making active smoking a major share of the tracked patient base.
 2. Roughly 7,000 patients (7K) carry a recorded organ category and roughly 6,000 patients (6K) carry a diagnosed health condition, showing substantial clinical morbidity across the cohort.
